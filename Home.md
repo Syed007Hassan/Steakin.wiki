@@ -144,6 +144,15 @@ _**idContactUs**_ | Fname | LName | Email | Phone | Message
 * HYPER TERMINAL
 * MYSQL WORKBENCH
 
+### 8. HOW TO RUN?
+`git clone https://github.com/Syed007Hassan/Steakin.git `
+
+`cd (to the cloned directory)`
+
+`npm i`
+
+`nodemon server.js`
+
 
 
 
